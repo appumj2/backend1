@@ -1,0 +1,17 @@
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\service\RideService.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\repository\UserRepository.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\entity\Vendor.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\config\KafkaConfig.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\repository\OrderRepository.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\entity\Order.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\entity\Role.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\config\SecurityConfig.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\security\JwtUtils.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\entity\User.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\DeliveryPlatformApplication.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\service\FoodService.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\controller\AuthController.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\controller\TestController.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\controller\OrderController.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\service\GroceryService.java
+E:\deliveryapp\backend\src\main\java\com\uoms\delivery\repository\RoleRepository.java
